@@ -19,6 +19,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Lapak Bantul',
+      debugShowCheckedModeBanner: false,
       home: const LoginPage(),
     );
   }
