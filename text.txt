@@ -1,7 +1,3 @@
-import 'package:flutter/material.dart';
-import 'package:lapak_bantul/landing.dart';
-import 'package:lapak_bantul/register.dart';
-
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
 

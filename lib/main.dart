@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:lapak_bantul/detail.dart';
+import 'package:lapak_bantul/screens/tax/detail.dart';
 import 'package:lapak_bantul/home.dart';
 import 'package:lapak_bantul/landing.dart';
-import 'package:lapak_bantul/layanan_keliling.dart';
-import 'package:lapak_bantul/login.dart';
-import 'package:lapak_bantul/pbb.dart';
-import 'package:lapak_bantul/register.dart';
+import 'package:lapak_bantul/screens/tax/layanan_keliling.dart';
+import 'package:lapak_bantul/screens/auth/login.dart';
+import 'package:lapak_bantul/screens/tax/pbb.dart';
+import 'package:lapak_bantul/screens/auth/register.dart';
+import 'package:lapak_bantul/screens/splash/splash_screen.dart';
+import 'package:lapak_bantul/main_navigation.dart';
 
 void main() {
   runApp(const MyApp());
@@ -20,7 +22,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Lapak Bantul',
       debugShowCheckedModeBanner: false,
-      home: const LoginPage(),
+      home: const OnboardingScreen(),
     );
   }
 }

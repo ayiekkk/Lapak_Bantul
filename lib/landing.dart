@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:lapak_bantul/home.dart';
-import 'package:lapak_bantul/layanan_keliling.dart';
-import 'package:lapak_bantul/pbb.dart';
+import 'package:lapak_bantul/screens/tax/layanan_keliling.dart';
+import 'package:lapak_bantul/screens/tax/pbb.dart';
 
 class LandingPage extends StatelessWidget {
   const LandingPage({super.key});

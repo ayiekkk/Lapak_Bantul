@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lapak_bantul/detail.dart';
+import 'package:lapak_bantul/screens/tax/detail.dart';
 
 class PBBPage extends StatelessWidget {
   const PBBPage({super.key});
